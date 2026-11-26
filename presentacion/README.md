@@ -1,6 +1,7 @@
 # Presentaciones finales
 
 - `Stay_Vertical_Presentacion_Conjunta.pptx`: las dos materias en una sola presentación (57 diapositivas): introducción común, Parte A (Visión por Computadora), Parte B (Inteligencia Artificial 2), demostración en vivo y código de ambas, y un cierre común. Usa las mismas figuras y demos que las presentaciones por separado.
+- `GUION_Presentacion_Conjunta.md`: guion completo para exponer la presentación conjunta, diapositiva por diapositiva, con tiempos, acciones de la demo y preguntas probables. El mismo texto está en las notas del orador del .pptx; si se edita el guion, `python presentacion/poner_guion_en_notas.py` lo vuelve a copiar a las notas.
 
 # Presentación final · Visión por Computadora
 
